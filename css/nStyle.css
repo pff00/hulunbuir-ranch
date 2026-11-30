@@ -1,0 +1,155 @@
+.box {
+    border-bottom: 2px solid #eeeeee;
+    height: 110px;
+}
+.box .fl {
+    width: 150px;
+    text-align: center;
+    height: 80px;
+    border-right: 1px solid grey;
+}
+.box .fl h4 {
+    font-size: 30px;
+    color: #c0d380;
+}
+.box .fl p {
+    font-size: 14px;
+    color: grey;
+}
+.box .fr img {
+    height: 90px;
+    width: 140px;
+}
+.box .cn {
+    width: 800px;
+    margin: 0 auto;
+}
+.box .cn h4 {
+    color: #c0d380;
+    font-size: 22px;
+    font-family: "Songti TC", "宋体";
+    cursor: pointer;
+}
+.box .cn h4:hover {
+    color: #5c8c50;
+}
+.box .cn p {
+    font-size: 12px;
+    color: grey;
+    line-height: 1.4em;
+    text-align: justify;
+    margin-top: 5px;
+}
+.details_page {
+    width: 1100px;
+    margin: 0 auto 100px;
+    display: flex;
+    justify-content: space-between;
+}
+.details_page .left_nav {
+    width: 26%;
+    background: #5c8c50;
+    height: 560px;
+    margin-top: 20px;
+    position: sticky;
+    top: 0;
+}
+.details_page .left_nav li {
+
+}
+.details_page .left_nav li h2 {
+    text-align: center;
+    color: #ffffff;
+    padding: 15px 0;
+    font-size: 24px;
+    border-bottom: 1px solid  #e1e1e1;
+}
+.details_page .left_nav li a {
+    display: block;
+    padding: 15px 0;
+    text-align: center;
+    color: #fff;
+    border-bottom: 1px solid #e1e1e1;
+}
+.details_page .left_nav li a:hover {
+    background: #8cb881;
+}
+.details_page .right_text {
+    width: 70%;
+}
+.details_page h2 {
+    text-align: center;
+    font-weight: normal;
+    font-size: 40px;
+}
+.details_page em {
+    text-align: center;
+    display: block;
+    font-size: 15px;
+    font-style: normal;
+    color: #494949;
+    margin: 30px 0 40px;
+    font-weight: bold;
+}
+.details_page h3 {
+    font-size: 24px;
+    letter-spacing: 2px;
+    margin: 20px 0;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.details_page h3 img {
+    width: 16px;
+}
+.details_page p {
+    margin: 10px auto;
+    line-height: 1.7em;
+    font-size: 15px;
+    letter-spacing: 1px;
+    text-align: justify;
+    text-indent: 2em;
+}
+.details_page .right_text>img {
+    width: 70%;
+    display: block;
+    margin: 30px auto;
+}
+.details .taof {
+    margin: 60px auto;
+}
+.details .taof h4 {
+    font-size: 30px;
+    font-weight: lighter;
+    margin-bottom: 20px;
+}
+.details .taof ul {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+.details .taof li {
+    flex: 1;
+    border-radius: 15px;
+    box-shadow: 0 5px 5px #dcdcdc;
+    overflow: hidden;
+}
+.details .taof img {
+    width: 100%;
+}
+.details .taof h5 {
+    padding: 20px;
+    font-size: 16px;
+}
+.details .taof li:hover {
+    box-shadow: 0 5px 5px #ff9999;
+    transition: .5s;
+}
+
+
+
+
+
+
+
+
