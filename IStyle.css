@@ -1,0 +1,246 @@
+.sec1{
+    background-color: #efefef;
+    height: 500px;
+    padding: 100px 0;
+    box-sizing: border-box;
+}
+.sec1 h3{
+    color: grey;
+    font-size: 40px;
+    font-weight: normal;
+}
+.sec1 h4{
+    color: #5c8c50;
+}
+.sec1 p{
+    margin: 30px 0;
+    width: 800px;
+    font-weight: lighter;
+    text-align: justify;
+    line-height: 30px;
+    letter-spacing: 2px;
+}
+#yinc {
+    display: none;
+}
+.sec1 button{
+    border: 0;
+    background-color: #5c8c50;
+    color: white;
+    width: 150px;
+    height: 40px;
+    border-radius: 20px 0 20px 0;
+    cursor: pointer;
+    transition: .5s;
+}
+.sec1 button:hover{
+    background: #3f4a40;
+}
+.sec1 .fl{
+
+}
+.sec1 .fr{
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    overflow: hidden;
+    background: -webkit-linear-gradient(top, #fff, #a5e495);
+    background: -moz-linear-gradient(top, #fff, #a5e495);
+    background: -ms-linear-gradient(top, #fff, #a5e495);
+    background: -o-linear-gradient(top, #fff, #a5e495);
+    padding: 30px;
+    box-sizing: border-box;
+}
+.sec1 .fr img{
+    width: 100%;
+}
+.sec2{
+    margin: 50px auto;
+}
+.sec2>.fl{
+    width: 590px;
+    height: 580px;
+    background: #efefef;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.sec2>.fr{
+    width: 590px;
+    height: 580px;
+}
+.sec2>.fr ul{
+    width: 590px;
+}
+.sec2>.fr ul li:nth-of-type(2){float: right;}
+.sec2>.fr li{
+    float: left;
+}
+.sec2>.fr li.ImgT{
+    width: 285px;
+    height: 280px;
+    box-sizing: border-box;
+    background: #efefef;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+    /*border: 1px solid #ff4400;*/
+}
+.TH2{
+    font-size: 22px;
+    color: #5c8c50;
+    margin-bottom: 30px;
+}
+.TH2 a{
+    float: right;
+    font-size: 13px;
+    color: gray;
+}
+.TH2 a:hover{
+    color: #ff4400;
+}
+.sec2>.fr li.ImgT .TextP{margin: 20px 0 0 10px;}
+.TextP{
+    margin: 40px 0 0 30px;
+}
+.sec2>.fr li.ImgT .TextP h4{font-size: 20px;}
+.TextP h4{
+    font-weight: normal;
+    font-size: 24px;
+}
+.TextP hr{
+    height: 5px;
+    width: 30px;
+    background-color: #5c8c50;
+    border: 0;
+    margin: 10px 0;
+}
+.sec2>.fr li.ImgT .TextP p{font-size: 15px;}
+.TextP p{
+    color: #78787c
+}
+.ImgT{
+    /*text-align: center;*/
+}
+
+.sec2>.fr li.ImgT img {
+    margin-top: -30px;
+    width: 100%;
+    height: 180px;
+}
+.ImgT img{
+    text-align: center;
+    display: block;
+    margin: 20px auto 0;
+    /*border: 1px solid #ff4400;*/
+    /*margin-top: 30px;*/
+}
+.sec3{
+    height: 600px;
+    width: 100%;
+    background: url("../images/mc7.png") center/100% 100% no-repeat;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    box-sizing: border-box;
+    position: relative;
+}
+.sec3::before {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: rgba(0,0,0,0.05);
+    z-index: 10;
+}
+.sec3 div{
+    cursor: pointer;
+    border: 0.2px solid white;
+    flex: 1;
+    padding: 80px 0 0 30px;
+    box-sizing: border-box;
+    z-index: 999;
+}
+.sec3 div:hover{
+    /*background-color: rgba(255, 183, 27, 0.8);*/
+    background: rgba(255,255,255,0.5);
+    color: #5c8c50;
+}
+.sec3 div:nth-child(even){
+    padding-top: 200px;
+}
+.sec3 div h3{
+    font-size: 60px;
+    font-weight: normal;
+}
+.sec3 div p:nth-of-type(1){
+    font-size: 24px;
+    margin: 40px 0 20px;
+}
+.sec3 div p:nth-of-type(2){
+    font-weight: lighter;
+    font-size: 15px;
+    width: 75%;
+    text-align: justify;
+}
+.sec4{
+    margin: 50px auto;
+}
+.sec4 h2{
+    margin-bottom: 20px;
+}
+.sec4>.fl{
+    width: 580px;
+}
+.sec4 h4{
+    font-weight: normal;
+    font-size: 16px;
+}
+.sec4 p{
+    color: grey;
+    font-size: 14px;
+    margin: 20px 0;
+    line-height: 25px;
+    width: 500px;
+}
+.sec4 img{
+    width: 100%;
+}
+.sec4 .span1{
+    color: grey;
+    font-size: 14px;
+    margin-top: 15px;
+    display: block;
+    cursor: pointer;
+}
+.sec4 .span1:hover{
+    color: #ff4400;
+}
+.sec4>.fr{
+    width: 580px;
+}
+.sec4>.fr p{
+    width: 250px;
+    text-align: justify;
+}
+.sec4>.fr .fl{
+    width: 270px;
+}
+.sec4>.fr .fr{
+    width: 270px;
+}
+.sec5{
+    background: url("../images/mc8.png") center / 100% auto no-repeat;
+    width: 100%;
+    height: 200px;
+}
+.sec5 p{
+    color: #ffffff;
+    padding: 70px;
+    font-size: 30px;
+}
